@@ -253,7 +253,7 @@ transition:.3s
 <p>Intelligent Crop Management & Precision Farming System</p>
 
 <a href="/login"><button class="btn primary">Get Started</button></a>
-<button class="btn secondary">Live Demo</button>
+<a href="https://youtu.be/Yk8nxegRrbM?si=qmov-IyB_EBY7eV3+--"><button class="btn secondary">Live Demo</button></a>
 </div>
 </div>
 
@@ -687,7 +687,6 @@ def detect():
 
     img_pil = Image.open(file).convert("RGB")
     img = preprocess(img_pil)
-
     pred = model.predict(img)
     confidence = float(np.max(pred))
     index = int(np.argmax(pred))
